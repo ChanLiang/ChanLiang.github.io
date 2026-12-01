@@ -21,7 +21,7 @@ My research goal is to make language models more capable without making them les
  
 * **LLM reasoning.** LLM reasoning and interaction typically unfold over long horizons, yet outcome-based RL provides only a sparse reward at the end. Through better credit assignment and targeted exploration, we turn it into a stronger learning signal for reasoning models. [[BRIDGE](https://arxiv.org/pdf/2509.06948) ICML'26, [EEPO](https://openreview.net/pdf?id=ObF4WIMkY6) ICLR'26, [FlowTD](https://openreview.net/pdf?id=BjiTPhufxQ) Math-AI@NeurIPS'26]
 * **Robust alignment.** LLM alignment is fragile: a range of downstream operations can undo it, from adversarial inputs to malicious finetuning. We build robust alignment methods that hold up across diverse settings. [[PEARL](https://openreview.net/pdf?id=txoJvjfI9w) ICLR'25, [VAA](https://openreview.net/pdf?id=EMHED4WTHT) ICML'25]
-* **Trustworthy generation.** LLM-generated content is now used at scale in search, recommendation, and everyday life. We ask whether it can be trusted — evaluating its reliability and making it traceable. [[WatME](https://aclanthology.org/2024.acl-long.496/) ACL'24, [CONNER](https://aclanthology.org/2023.emnlp-main.390.pdf) EMNLP'23, [FORGE](https://arxiv.org/pdf/2606.13610) EMNLP'26].
+* **Trustworthy generation.** LLM-generated content is now widely used in search, recommendation, and everyday life. We ask whether it can be trusted — evaluating its reliability and making it traceable. [[WatME](https://aclanthology.org/2024.acl-long.496/) ACL'24, [CONNER](https://aclanthology.org/2023.emnlp-main.390.pdf) EMNLP'23, [FORGE](https://arxiv.org/pdf/2606.13610) EMNLP'26].
   
 Feel free to reach out if you’d like to chat about research or explore potential opportunities.
 
