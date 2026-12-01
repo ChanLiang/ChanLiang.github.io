@@ -10,10 +10,12 @@ author_profile: false
 * **[Learning Dynamics of On-Policy Distillation](https://arxiv.org/abs/2611.08016)**  
   Guan Zhe Hong, Sumeet Ramesh Motwani, **Liang Chen**, Yangchen Pan, Junchi Yu, Jialin Yu, Philip Torr, Yi Ren
 
-* **[Controlled Memory Interference in Continual LLM Agents](https://arxiv.org/abs/2608.07622)**  
-  Ao Ding, Hongzong Li, Shiqin Tang, Li Zhang, **Liang Chen**, Xuyang Chen, Zi Liang
 
 ## 2026
+
+* **[Controlled Memory Interference in Continual LLM Agents](https://arxiv.org/abs/2608.07622)**  
+  Ao Ding, Hongzong Li, Shiqin Tang, Li Zhang, **Liang Chen**, Xuyang Chen, Zi Liang  
+  *AAAI 2027*
 
 * **[Learning Posterior Teachers for On-Policy Distillation](https://openreview.net/pdf?id=BjiTPhufxQ)**  
   **Liang Chen**, Xueting Han, Tong Che, Hongzong Li, Jing Bai  
