@@ -16,9 +16,8 @@ I received my Ph.D. from [The Chinese University of Hong Kong](https://www.cuhk.
 and was a visiting researcher at [LMU Munich](https://www.lmu.de/en/) with [Prof. Hinrich Schütze](https://cisnlp.github.io/about/). 
 Earlier, I received my M.S. from Peking University and B.S. from Northwestern Polytechnical University.
 
+I study how to train large language models from imperfect signals. In post-training the supervision is always imperfect, yet standard recipes often ignore it. I work on understanding how these imperfections shape what the model learns, and on building training methods that learn reliably from them.
 
-My research goal is to make language models more capable without making them less reliable. In post-training the supervision is always imperfect, yet standard recipes are designed as if it were clean. I work on understanding how that imperfection surfaces in the trained model, and on building training methods that keep models capable and reliable in spite of it.
- 
 * **LLM reasoning.** LLM reasoning and interaction typically unfold over long horizons, yet outcome-based RL provides only a sparse reward at the end. Through better credit assignment and targeted exploration, we turn it into a stronger learning signal for reasoning models. [[BRIDGE](https://arxiv.org/pdf/2509.06948) ICML'26, [EEPO](https://openreview.net/pdf?id=ObF4WIMkY6) ICLR'26, [FlowTD](https://openreview.net/pdf?id=BjiTPhufxQ) Math-AI@NeurIPS'26]
 * **Robust alignment.** LLM alignment is fragile: a range of downstream operations can undo it, from adversarial inputs to malicious finetuning. We build robust alignment methods that hold up across diverse settings. [[PEARL](https://openreview.net/pdf?id=txoJvjfI9w) ICLR'25, [VAA](https://openreview.net/pdf?id=EMHED4WTHT) ICML'25]
 * **Trustworthy generation.** LLM-generated content is now widely used in search, recommendation, and everyday life. We ask whether it can be trusted — evaluating its reliability and making it traceable. [[WatME](https://aclanthology.org/2024.acl-long.496/) ACL'24, [CONNER](https://aclanthology.org/2023.emnlp-main.390.pdf) EMNLP'23, [FORGE](https://arxiv.org/pdf/2606.13610) EMNLP'26].
