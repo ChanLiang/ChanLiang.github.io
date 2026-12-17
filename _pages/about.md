@@ -18,7 +18,7 @@ Earlier, I received my M.S. from Peking University and B.S. from Northwestern Po
 
 I study how to train large language models from imperfect signals. In post-training the supervision is always imperfect, yet standard recipes often ignore it. I work on understanding how these imperfections shape what the model learns, and on building training methods that learn reliably from them.
 
-* **Learning from experience.** LLM reasoning and interaction often unfold over long horizons, yet feedback is typically sparse, with only a single reward at the end. We study how to make better use of such feedback through principled credit assignment, targeted exploration, and learning from failures. [[BRIDGE](https://arxiv.org/pdf/2509.06948) ICML'26, [EEPO](https://openreview.net/pdf?id=ObF4WIMkY6) ICLR'26, [FlowTD](https://openreview.net/pdf?id=frQZP31oP9) ICLR'27, [Negative Space](https://openreview.net/pdf?id=rfMY82zg3B) ICLR'27]  
+* **Learning from experience.** LLM reasoning and interaction often unfold over long horizons, yet feedback is typically sparse, with only a single reward at the end. We study how to make better use of such feedback through principled credit assignment, targeted exploration, and learning from failures. [[BRIDGE](https://arxiv.org/pdf/2509.06948) ICML'26, [EEPO](https://openreview.net/pdf?id=ObF4WIMkY6) ICLR'26, [PosteriorTD](https://openreview.net/pdf?id=frQZP31oP9) ICLR'27, [TTT-retry](https://openreview.net/pdf?id=rfMY82zg3B) ICLR'27]  
 * **Robust alignment.** Maintaining LLM alignment with human values is challenging: a range of downstream operations can undo it, from adversarial inputs to malicious fine-tuning. We build robust alignment methods that hold up across diverse settings. [[PEARL](https://openreview.net/pdf?id=txoJvjfI9w) ICLR'25, [VAA](https://openreview.net/pdf?id=EMHED4WTHT) ICML'25]  
 * **Trustworthy generation.** LLM-generated content is increasingly shaping how people access information and make decisions. We examine its reliability in search and recommendation, and develop methods to make it traceable. [[WatME](https://aclanthology.org/2024.acl-long.496/) ACL'24, [CONNER](https://aclanthology.org/2023.emnlp-main.390.pdf) EMNLP'23, [FORGE](https://arxiv.org/pdf/2606.13610) EMNLP'26]
   
@@ -49,7 +49,7 @@ Feel free to reach out if you’d like to chat about research or explore potenti
   *ICLR 2027*
 
 
-- [Learning Posterior Teachers for On-Policy Self-Distillation](https://openreview.net/pdf?id=frQZP31oP9)  
+- [Student as Prior, Teacher as Posterior: A Principle for On-Policy Self-Distillation](https://openreview.net/pdf?id=frQZP31oP9)  
   **Liang Chen**, Xueting Han, Tong Che, Hongzong Li, Jing Bai  
   *ICLR 2027*
 
