@@ -18,7 +18,7 @@ Earlier, I received my M.S. from Peking University and B.S. from Northwestern Po
 
 I study how to train large language models from imperfect signals. In post-training the supervision is always imperfect, yet standard recipes often ignore it. I work on understanding how these imperfections shape what the model learns, and on building training methods that learn reliably from them.
 
-* **LLM reasoning.** LLM reasoning and interaction typically unfold over long horizons, yet outcome-based RL provides only a sparse reward at the end. Through better credit assignment and targeted exploration, we turn it into a stronger learning signal for reasoning models. [[BRIDGE](https://arxiv.org/pdf/2509.06948) ICML'26, [EEPO](https://openreview.net/pdf?id=ObF4WIMkY6) ICLR'26, [FlowTD](https://openreview.net/pdf?id=BjiTPhufxQ) Math-AI@NeurIPS'26]
+* **LLM reasoning.** LLM reasoning and interaction typically unfold over long horizons, yet outcome-based RL provides only a sparse reward at the end. Through better credit assignment, targeted exploration, we turn it into a stronger learning signal for reasoning models. [[BRIDGE](https://arxiv.org/pdf/2509.06948) ICML'26, [EEPO](https://openreview.net/pdf?id=ObF4WIMkY6) ICLR'26, [FlowTD](https://openreview.net/pdf?id=frQZP31oP9) ICLR'27, [Negative Space](https://openreview.net/pdf?id=rfMY82zg3B) ICLR'27].
 * **Robust alignment.** LLM alignment is fragile: a range of downstream operations can undo it, from adversarial inputs to malicious finetuning. We build robust alignment methods that hold up across diverse settings. [[PEARL](https://openreview.net/pdf?id=txoJvjfI9w) ICLR'25, [VAA](https://openreview.net/pdf?id=EMHED4WTHT) ICML'25]
 * **Trustworthy generation.** LLM-generated content is now widely used in search, recommendation, and everyday life. We ask whether it can be trusted — evaluating its reliability and making it traceable. [[WatME](https://aclanthology.org/2024.acl-long.496/) ACL'24, [CONNER](https://aclanthology.org/2023.emnlp-main.390.pdf) EMNLP'23, [FORGE](https://arxiv.org/pdf/2606.13610) EMNLP'26].
   
@@ -26,6 +26,7 @@ Feel free to reach out if you’d like to chat about research or explore potenti
 
 ## News
 
+* [12/2026] Two papers on [on-policy distillation](https://openreview.net/pdf?id=frQZP31oP9) and [test-time learning](https://openreview.net/pdf?id=rfMY82zg3B) accepted at ICLR 2027.
 * [08/2026] One paper on [agentic memory](https://arxiv.org/pdf/2608.07622) accepted at AAAI 2027.
 * [10/2026] I am invited to serve as an Area Chair of ACL ARR.
 * [09/2026] Two papers accepted at Math-AI@NeurIPS 2026.
@@ -41,6 +42,17 @@ Feel free to reach out if you’d like to chat about research or explore potenti
 * [10/2023] One paper on [generation-as-retrieval](https://aclanthology.org/2023.emnlp-main.390.pdf) accepted at EMNLP 2023.
 
 ## Selected publications ([Full list](/publications/))
+
+
+- [Test-time Learning from Reasoning Failures](https://openreview.net/pdf?id=rfMY82zg3B)  
+  **Liang Chen**, Tong Che, Zeming Chen, Li Shen, Antoine Bosselut  
+  *ICLR 2027*
+
+
+- [Learning Posterior Teachers for On-Policy Self-Distillation](https://openreview.net/pdf?id=frQZP31oP9)  
+  **Liang Chen**, Xueting Han, Tong Che, Hongzong Li, Jing Bai  
+  *ICLR 2027*
+
 
 - [Beyond Two-Stage Training: Cooperative SFT and RL for LLM Reasoning](https://arxiv.org/abs/2509.06948)  
   **Liang Chen**, Xueting Han, Li Shen, Jing Bai, Kam-Fai Wong  
