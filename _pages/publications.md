@@ -10,16 +10,24 @@ author_profile: false
 * **[Learning Dynamics of On-Policy Distillation](https://arxiv.org/abs/2611.08016)**  
   Guan Zhe Hong, Sumeet Ramesh Motwani, **Liang Chen**, Yangchen Pan, Junchi Yu, Jialin Yu, Philip Torr, Yi Ren
 
+## 2027
 
-## 2026
+- **[Learning Posterior Teachers for On-Policy Self-Distillation](https://openreview.net/pdf?id=frQZP31oP9)**    
+  **Liang Chen**, Xueting Han, Tong Che, Hongzong Li, Jing Bai  
+  *ICLR 2027*
+
+- **[Test-time Learning from Reasoning Failures](https://openreview.net/pdf?id=rfMY82zg3B)**    
+  **Liang Chen**, Tong Che, Zeming Chen, Li Shen, Antoine Bosselut  
+  *ICLR 2027*
+
 
 * **[Controlled Memory Interference in Continual LLM Agents](https://arxiv.org/abs/2608.07622)**  
   Ao Ding, Hongzong Li, Shiqin Tang, Li Zhang, **Liang Chen**, Xuyang Chen, Zi Liang  
   *AAAI 2027*
 
-* **[Learning Posterior Teachers for On-Policy Distillation](https://openreview.net/pdf?id=BjiTPhufxQ)**  
-  **Liang Chen**, Xueting Han, Tong Che, Hongzong Li, Jing Bai  
-  *Math-AI@NeurIPS 2026*
+
+## 2026
+
 
 * **[DoubtLess: Training-Free Contrastive Decoding for Efficient Mathematical Reasoning](https://openreview.net/pdf?id=A9zB4Kb9Ii)**  
   Minghao Luo, **Liang Chen⁺**  
